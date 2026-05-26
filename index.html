@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Goldenclope | Custom Steel Fabrication & Metalwork Johannesburg</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#080a06;--surface:#0f120d;--gold:#c8a84b;--orange:#e07020;--cream:#f0ede8;--muted:#5a5e54;--border:rgba(200,168,75,0.15)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Barlow',sans-serif;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.1rem 6vw;display:flex;justify-content:space-between;align-items:center;background:rgba(8,10,6,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.logo{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:var(--cream);text-decoration:none}
+.logo span{color:var(--gold)}
+.nav-cta{padding:0.6rem 1.5rem;background:var(--gold);color:var(--bg);text-decoration:none;font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;transition:opacity 0.3s}
+.nav-cta:hover{opacity:0.85}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;padding-top:4.5rem}
+.hero-left{padding:5rem 4vw 5rem 8vw;display:flex;flex-direction:column;justify-content:center}
+.hero-tag{font-family:'Barlow Condensed',sans-serif;font-size:0.75rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;font-weight:500}
+.hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(4rem,7vw,7rem);font-weight:800;line-height:0.9;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:1.4rem;color:var(--cream)}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:0.86rem;color:rgba(240,237,232,0.5);line-height:1.85;max-width:400px;margin-bottom:2rem;font-weight:300}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-gold{padding:0.9rem 2rem;background:var(--gold);color:var(--bg);text-decoration:none;font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;transition:opacity 0.3s}
+.btn-gold:hover{opacity:0.85}
+.btn-ghost{padding:0.9rem 2rem;border:1px solid rgba(240,237,232,0.2);color:var(--cream);text-decoration:none;font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;font-weight:400;transition:all 0.3s}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-right{overflow:hidden;position:relative}
+.hero-right img{width:100%;height:100%;object-fit:cover;filter:brightness(0.7)}
+.hero-right::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--bg) 0%,transparent 15%)}
+.services{background:var(--surface);padding:6rem 6vw}
+.sec-label{font-family:'Barlow Condensed',sans-serif;font-size:0.72rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;font-weight:500}
+.sec-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.5rem,5vw,5rem);font-weight:800;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:2.5rem;line-height:0.95;color:var(--cream)}
+.sec-title span{color:var(--gold)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border)}
+.svc{background:var(--surface);padding:2.5rem 2rem;border-left:3px solid transparent;transition:all 0.3s}
+.svc:hover{background:var(--bg);border-left-color:var(--gold)}
+.svc-icon{font-size:1.8rem;margin-bottom:0.8rem}
+.svc h3{font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.5rem;color:var(--cream)}
+.svc p{font-size:0.76rem;color:var(--muted);line-height:1.75;font-weight:300}
+.portfolio{background:var(--bg);padding:6rem 6vw}
+.port-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:2.5rem}
+.port-img img{width:100%;height:480px;object-fit:cover;filter:brightness(0.8)}
+.port-text p{font-size:0.83rem;color:rgba(240,237,232,0.45);line-height:1.9;margin-bottom:1.4rem;font-weight:300}
+.stats-bar{background:var(--gold);padding:3rem 6vw;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat h3{font-family:'Barlow Condensed',sans-serif;font-size:3.5rem;font-weight:800;color:var(--bg)}
+.stat p{font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(8,10,6,0.6);margin-top:0.2rem;font-weight:600}
+.cta{background:var(--surface);padding:7rem 6vw;text-align:center}
+.cta h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(3rem,6vw,6rem);font-weight:800;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:1rem;color:var(--cream)}
+.cta h2 span{color:var(--gold)}
+.cta p{font-size:0.82rem;color:rgba(240,237,232,0.4);max-width:420px;margin:0 auto 2.5rem;line-height:1.9;font-weight:300}
+.contact-grid{display:flex;justify-content:center;gap:4rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.contact-item span{display:block;font-size:0.55rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;font-weight:600}
+.contact-item a{font-size:0.88rem;color:var(--cream);text-decoration:none}
+.contact-item a:hover{color:var(--gold)}
+footer{border-top:1px solid var(--border);padding:1.8rem 6vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer p{font-size:0.62rem;color:rgba(240,237,232,0.15)}
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:200;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:26px;height:26px;fill:#fff}
+@media(max-width:768px){.hero{grid-template-columns:1fr}.hero-right{display:none}.hero-left{padding:8rem 6vw 5rem}.svc-grid{grid-template-columns:1fr}.port-grid{grid-template-columns:1fr}.stats-bar{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="logo"><span>Golden</span>clope</a>
+  <a href="https://www.instagram.com/goldenclope/" class="nav-cta" target="_blank">Get a Quote</a>
+</nav>
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">Custom Metal Fabrication · Johannesburg</p>
+    <h1>Steel Built<br/>to <span>Last.</span></h1>
+    <p class="hero-sub">Goldenclope designs and fabricates custom steel structures — pergolas, carports, gates, furniture, and bespoke metalwork — built for Johannesburg homes and businesses that demand quality.</p>
+    <div class="hero-ctas">
+      <a href="https://www.instagram.com/goldenclope/" class="btn-gold" target="_blank">Request a Quote</a>
+      <a href="#services" class="btn-ghost">Our Services</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://media.base44.com/images/public/69ffbad7b9520cdef58a47b2/5d43aa9de_generated_image.png" alt="Goldenclope metal fabrication Johannesburg"/>
+  </div>
+</section>
+<section class="services" id="services">
+  <p class="sec-label">Services</p>
+  <h2 class="sec-title">What We <span>Build.</span></h2>
+  <div class="svc-grid">
+    <div class="svc"><div class="svc-icon">🏗️</div><h3>Pergola Designs</h3><p>Custom steel pergolas for outdoor entertaining spaces. Engineered to last, designed to impress.</p></div>
+    <div class="svc"><div class="svc-icon">🚗</div><h3>Carports</h3><p>Modern steel carport structures. Single, double, and triple bay designs — built to your spec.</p></div>
+    <div class="svc"><div class="svc-icon">🔩</div><h3>Gates & Fencing</h3><p>Custom security gates, sliding doors, and boundary fencing. Functional, secure, and precise.</p></div>
+    <div class="svc"><div class="svc-icon">🪑</div><h3>Steel Furniture</h3><p>Bespoke steel-frame furniture, shelving, and décor pieces for residential and commercial spaces.</p></div>
+    <div class="svc"><div class="svc-icon">🏠</div><h3>Interior Metalwork</h3><p>Steel staircase railings, feature walls, and custom interior fabrication for modern spaces.</p></div>
+    <div class="svc"><div class="svc-icon">🔧</div><h3>Custom Fabrication</h3><p>Have a unique brief? Goldenclope handles custom one-off projects for residential and commercial clients.</p></div>
+  </div>
+</section>
+<section class="portfolio">
+  <p class="sec-label">Our Work</p>
+  <div class="port-grid">
+    <div class="port-img"><img src="https://media.base44.com/images/public/69ffbad7b9520cdef58a47b2/263f4bcdb_generated_image.png" alt="Goldenclope fabrication work"/></div>
+    <div class="port-text">
+      <h2 class="sec-title" style="margin-bottom:1.5rem">We Are in the Business of <span>Beautifying</span> Your Space.</h2>
+      <p>Goldenclope works across metal, wood, and interior design — running all your project errands with precision and speed. From concept to installation, every project is handled by our skilled in-house team.</p>
+      <p>We deliver very fast, and our finish quality speaks for itself. Browse our work on Instagram to see current and completed projects.</p>
+      <a href="https://www.instagram.com/goldenclope/" class="btn-gold" target="_blank" style="display:inline-block;margin-top:1rem">View Our Portfolio</a>
+    </div>
+  </div>
+</section>
+<div class="stats-bar">
+  <div class="stat"><h3>100%</h3><p>Custom Built</p></div>
+  <div class="stat"><h3>Fast</h3><p>Delivery Times</p></div>
+  <div class="stat"><h3>JHB</h3><p>Johannesburg Based</p></div>
+  <div class="stat"><h3>✓</h3><p>Free Quotations</p></div>
+</div>
+<section class="cta">
+  <p class="sec-label">Contact</p>
+  <h2>Build Something <span>Great.</span></h2>
+  <p>DM on Instagram or WhatsApp to request a free quote. Goldenclope serves Johannesburg and surrounding areas.</p>
+  <div class="contact-grid">
+    <div class="contact-item"><span>Instagram</span><a href="https://www.instagram.com/goldenclope/" target="_blank">@goldenclope</a></div>
+    <div class="contact-item"><span>DM for Quote</span><a href="https://www.instagram.com/goldenclope/" target="_blank">Send a Message</a></div>
+  </div>
+  <a href="https://www.instagram.com/goldenclope/" class="btn-gold" target="_blank">Request a Free Quote</a>
+</section>
+<footer>
+  <p>© 2026 Goldenclope · Custom Steel Fabrication · Johannesburg</p>
+  <p>Pergolas · Carports · Gates · Furniture · Metalwork</p>
+</footer>
+<a href="https://www.instagram.com/goldenclope/" class="wa-float" target="_blank" aria-label="Instagram">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+</a>
+</body>
+</html>
